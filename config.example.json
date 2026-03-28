@@ -1,0 +1,18 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "oracle": "0x1111111111111111111111111111111111111111",
+  "exchange": "0x2222222222222222222222222222222222222222",
+  "reactive": {
+    "priceDroppedTopic0": "0x348585029674530d81cc56057efe10362f245a962b2a46e9818cdcc3f18333ed",
+    "callbackGasLimit": 1000000
+  },
+  "oracleConfig": {
+    "liquidationThreshold": 2500,
+    "defaultHedgeAmount": 10000
+  },
+  "aliases": {
+    "UserA": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "UserB": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  }
+}
